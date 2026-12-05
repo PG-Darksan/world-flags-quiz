@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>世界の国旗・首都アトラス — 全197カ国の国旗クイズ・首都クイズ・国旗の歴史＆世界地図</title>
+  <meta
+    name="description"
+    content="世界全197カ国・地域の国旗クイズと首都クイズに挑戦！国旗の由来・歴史年表・デザイン系統・そっくり国旗の見分け方から、インタラクティブ世界地図で首都の位置まで楽しく学べる無料Webサイト。"
+  />
+  <link rel="canonical" href="https://pg-darksan.github.io/world-flags-quiz/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="世界の国旗・首都アトラス — 国旗クイズ・首都クイズ・国旗の歴史＆世界地図" />
+  <meta property="og:description" content="全197カ国の国旗クイズ・首都クイズ・地図ピン問題に加え、国旗の歴史やデザイン系統、首都の正確な位置をインタラクティブ世界地図で学べる総合学習サイト。" />
+  <meta property="og:url" content="https://pg-darksan.github.io/world-flags-quiz/" />
+  <meta name="twitter:card" content="summary" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./css/style.css" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "世界の国旗・首都アトラス",
+      "url": "https://pg-darksan.github.io/world-flags-quiz/",
+      "inLanguage": "ja",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "All",
+      "description": "世界全197カ国・地域の国旗クイズ、首都クイズ、国旗の歴史解説、首都の位置を学べるインタラクティブ世界地図を備えた無料学習Webサイト。"
+    }
+  </script>
+
+  <script defer src="./js/license.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" id="skip-link">本文へスキップ</a>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#flag-quiz" id="brand-home-link" data-switch-view="flag-quiz" aria-label="世界の国旗・首都アトラス トップへ">
+        <img class="brand-mark" src="./favicon.svg" alt="" width="36" height="36" />
+        <span>
+          <span class="brand-title">世界の国旗・首都アトラス</span>
+          <span class="brand-sub">World Flags &amp; Capitals</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="メインメニュー" role="tablist">
+        <button type="button" class="nav-tab is-active" id="tab-flag-quiz" role="tab" aria-selected="true" aria-controls="view-flag-quiz" data-switch-view="flag-quiz">国旗クイズ</button>
+        <button type="button" class="nav-tab" id="tab-capital-quiz" role="tab" aria-selected="false" aria-controls="view-capital-quiz" data-switch-view="capital-quiz">首都クイズ</button>
+        <button type="button" class="nav-tab" id="tab-map" role="tab" aria-selected="false" aria-controls="view-map" data-switch-view="map">世界地図で学ぶ</button>
+        <button type="button" class="nav-tab" id="tab-atlas" role="tab" aria-selected="false" aria-controls="view-atlas" data-switch-view="atlas">国旗・首都図鑑</button>
+        <button type="button" class="nav-tab" id="tab-history" role="tab" aria-selected="false" aria-controls="view-history" data-switch-view="history">国旗の歴史</button>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-visitor-chip" id="header-visitor-chip" data-visitor-status title="グローバル来客数">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          </svg>
+          <span class="chip-label">来客</span>
+          <span class="counter-num" data-visitor-total>—</span>
+        </div>
+
+        <button
+          type="button"
+          class="ad-header-btn ad-slot"
+          id="header-ad-btn"
+          aria-label="広告：HisatorNotebook のご紹介を見る"
+          title="PR：HisatorNotebook（hisator-notebook.com）"
+        >
+          <img class="ad-header-logo" src="./assets/hisator-logo.webp" width="22" height="22" alt="" decoding="async" />
+          <span class="ad-header-name">HisatorNotebook</span>
+          <span class="ad-header-tag">広告</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Compact Editorial Hero -->
+  <section class="hero-strip" aria-labelledby="hero-heading">
+    <div class="container hero-grid">
+      <div>
+        <p class="hero-kicker">197 NATIONS · VEXILLOLOGY &amp; WORLD CAPITALS</p>
+        <h1 class="hero-title" id="hero-heading">世界の国旗と首都を、歴史と地図で身につける</h1>
+        <p class="hero-lead">
+          全197カ国・地域の公式比率SVG国旗を収録。国旗クイズ・首都クイズ・地図ピン問題で腕試ししながら、解答ごとに国旗の由来と首都の正確な位置を世界地図で確認できます。
+        </p>
+      </div>
+
+      <div class="hero-progress-card" aria-label="学習進捗">
+        <div class="hero-stats-row">
+          <div>
+            <span class="hero-stat-label">習得した国</span>
+            <span class="hero-stat-value" id="stat-mastered">0</span><span class="hero-stat-unit">/ 197</span>
+          </div>
+          <div>
+            <span class="hero-stat-label">最高連続正解</span>
+            <span class="hero-stat-value" id="stat-best-streak">0</span><span class="hero-stat-unit">問</span>
+          </div>
+          <div>
+            <span class="hero-stat-label">復習リスト</span>
+            <span class="hero-stat-value" id="stat-bookmarks">0</span><span class="hero-stat-unit">件</span>
+          </div>
+        </div>
+        <div class="mastery-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="197" aria-valuenow="0" id="mastery-progress-bar">
+          <div class="mastery-bar-fill" id="mastery-bar-fill"></div>
+        </div>
+        <div class="hero-quick-links">
+          <button type="button" class="btn btn-outline btn-sm" id="hero-go-capital" data-switch-view="capital-quiz">首都クイズへ</button>
+          <button type="button" class="btn btn-outline btn-sm" id="hero-go-map" data-switch-view="map">世界地図で首都を探す</button>
+          <button type="button" class="btn btn-outline btn-sm" id="hero-go-history" data-switch-view="history">国旗の歴史を学ぶ</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Workspace -->
+  <main class="main-content" id="main-content">
+    <div class="container">
+
+      <!-- ================================================================
+           VIEW 1: 国旗クイズ (Flag Quiz)
+           ================================================================ -->
+      <section class="view-panel" id="view-flag-quiz" role="tabpanel" aria-labelledby="tab-flag-quiz">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">国旗クイズ</h2>
+            <p class="section-desc">解答するとすぐに国旗の歴史・色の意味・首都の位置ミニ地図が表示されます（キーボード 1〜4 / Enter 対応）。</p>
+          </div>
+        </div>
+
+        <div class="quiz-shell">
+          <aside class="quiz-sidebar" aria-label="国旗クイズの設定">
+            <div class="control-block">
+              <span class="control-label">出題形式</span>
+              <div class="mode-stack" id="flag-mode-group">
+                <button type="button" class="mode-btn is-active" data-flag-mode="flag-to-name" id="flag-mode-f2n">
+                  <span class="mode-btn-title">国旗 → 国名を当てる</span>
+                  <span class="mode-btn-sub">大判国旗から4択で回答</span>
+                </button>
+                <button type="button" class="mode-btn" data-flag-mode="name-to-flag" id="flag-mode-n2f">
+                  <span class="mode-btn-title">国名 → 国旗を選ぶ</span>
+                  <span class="mode-btn-sub">4つの国旗から正しい1枚を選択</span>
+                </button>
+                <button type="button" class="mode-btn" data-flag-mode="lookalike" id="flag-mode-lookalike">
+                  <span class="mode-btn-title">激ムズ・そっくり国旗</span>
+                  <span class="mode-btn-sub">紛らわしい似た国旗同士で勝負</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <span class="control-label">出題地域</span>
+              <div class="chip-group" id="flag-region-group">
+                <button type="button" class="chip is-active" data-flag-region="all">全世界</button>
+                <button type="button" class="chip" data-flag-region="asia">アジア</button>
+                <button type="button" class="chip" data-flag-region="europe">欧州</button>
+                <button type="button" class="chip" data-flag-region="africa">アフリカ</button>
+                <button type="button" class="chip" data-flag-region="north-america">北中米</button>
+                <button type="button" class="chip" data-flag-region="south-america">南米</button>
+                <button type="button" class="chip" data-flag-region="oceania">オセアニア</button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <span class="control-label">難易度</span>
+              <div class="chip-group" id="flag-diff-group">
+                <button type="button" class="chip is-active" data-flag-diff="1">初級 (55)</button>
+                <button type="button" class="chip" data-flag-diff="2">中級 (129)</button>
+                <button type="button" class="chip" data-flag-diff="3">全197カ国</button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <span class="control-label">問題数</span>
+              <div class="chip-group" id="flag-count-group">
+                <button type="button" class="chip is-active" data-flag-count="10">10問</button>
+                <button type="button" class="chip" data-flag-count="20">20問</button>
+                <button type="button" class="chip" data-flag-count="endless">エンドレス</button>
+                <button type="button" class="chip" data-flag-count="weak">苦手復習</button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <button type="button" class="btn btn-primary" id="flag-restart-btn" style="width:100%;">
+                この設定で新しく開始
+              </button>
+            </div>
+          </aside>
+
+          <div class="quiz-stage" id="flag-quiz-stage" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           VIEW 2: 首都クイズ (Capital Quiz)
+           ================================================================ -->
+      <section class="view-panel" id="view-capital-quiz" role="tabpanel" aria-labelledby="tab-capital-quiz" hidden>
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">首都クイズ</h2>
+            <p class="section-desc">国名から首都を当てる定番モードに加え、世界地図上の赤いピンから首都を当てる地理モードや「最大都市と違う首都」特集も搭載。</p>
+          </div>
+        </div>
+
+        <div class="quiz-shell">
+          <aside class="quiz-sidebar" aria-label="首都クイズの設定">
+            <div class="control-block">
+              <span class="control-label">出題形式</span>
+              <div class="mode-stack" id="cap-mode-group">
+                <button type="button" class="mode-btn is-active" data-cap-mode="country-to-capital" id="cap-mode-c2cap">
+                  <span class="mode-btn-title">国名 → 首都を当てる</span>
+                  <span class="mode-btn-sub">国名と地域から首都を4択回答</span>
+                </button>
+                <button type="button" class="mode-btn" data-cap-mode="capital-to-country" id="cap-mode-cap2c">
+                  <span class="mode-btn-title">首都名 → 国を当てる</span>
+                  <span class="mode-btn-sub">首都名からどの国か逆引き</span>
+                </button>
+                <button type="button" class="mode-btn" data-cap-mode="map-to-capital" id="cap-mode-map">
+                  <span class="mode-btn-title">地図のピン → 首都を当てる</span>
+                  <span class="mode-btn-sub">世界地図の位置を見て首都を回答</span>
+                </button>
+                <button type="button" class="mode-btn" data-cap-mode="tricky-capitals" id="cap-mode-tricky">
+                  <span class="mode-btn-title">間違いやすい首都 33選</span>
+                  <span class="mode-btn-sub">キャンベラ・オタワ・ブラジリア等</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <span class="control-label">出題地域</span>
+              <div class="chip-group" id="cap-region-group">
+                <button type="button" class="chip is-active" data-cap-region="all">全世界</button>
+                <button type="button" class="chip" data-cap-region="asia">アジア</button>
+                <button type="button" class="chip" data-cap-region="europe">欧州</button>
+                <button type="button" class="chip" data-cap-region="africa">アフリカ</button>
+                <button type="button" class="chip" data-cap-region="north-america">北中米</button>
+                <button type="button" class="chip" data-cap-region="south-america">南米</button>
+                <button type="button" class="chip" data-cap-region="oceania">オセアニア</button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <span class="control-label">難易度</span>
+              <div class="chip-group" id="cap-diff-group">
+                <button type="button" class="chip is-active" data-cap-diff="1">初級 (55)</button>
+                <button type="button" class="chip" data-cap-diff="2">中級 (129)</button>
+                <button type="button" class="chip" data-cap-diff="3">全197カ国</button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <span class="control-label">問題数</span>
+              <div class="chip-group" id="cap-count-group">
+                <button type="button" class="chip is-active" data-cap-count="10">10問</button>
+                <button type="button" class="chip" data-cap-count="20">20問</button>
+                <button type="button" class="chip" data-cap-count="endless">エンドレス</button>
+                <button type="button" class="chip" data-cap-count="weak">苦手復習</button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <label class="toggle-row" for="cap-flag-hint-toggle">
+                <span>問題に国旗ヒントを表示</span>
+                <span class="toggle-switch">
+                  <input type="checkbox" id="cap-flag-hint-toggle" checked />
+                  <span class="toggle-slider"></span>
+                </span>
+              </label>
+            </div>
+
+            <div class="control-block">
+              <button type="button" class="btn btn-primary" id="cap-restart-btn" style="width:100%;">
+                この設定で新しく開始
+              </button>
+            </div>
+          </aside>
+
+          <div class="quiz-stage" id="capital-quiz-stage" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           VIEW 3: 世界地図で学ぶ (Interactive World Map)
+           ================================================================ -->
+      <section class="view-panel" id="view-map" role="tabpanel" aria-labelledby="tab-map" hidden>
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">世界地図で首都と国旗を学ぶ</h2>
+            <p class="section-desc">国や首都のピンをクリックすると、首都の正確な地理・東京からの距離・国旗の歴史を確認できます（ドラッグ移動・ホイール拡大対応）。</p>
+          </div>
+        </div>
+
+        <div class="map-toolbar">
+          <div class="chip-group" id="map-region-chips">
+            <button type="button" class="chip is-active" data-map-region="all">全世界</button>
+            <button type="button" class="chip" data-map-region="asia">アジア</button>
+            <button type="button" class="chip" data-map-region="europe">ヨーロッパ</button>
+            <button type="button" class="chip" data-map-region="africa">アフリカ</button>
+            <button type="button" class="chip" data-map-region="north-america">北中米・カリブ</button>
+            <button type="button" class="chip" data-map-region="south-america">南米</button>
+            <button type="button" class="chip" data-map-region="oceania">オセアニア</button>
+          </div>
+
+          <div class="map-zoom-controls">
+            <button type="button" class="chip chip-gold" id="map-tricky-toggle" aria-pressed="false">★ 間違いやすい首都のみ</button>
+            <button type="button" class="btn btn-outline btn-sm" id="map-zoom-in" aria-label="地図を拡大">＋ 拡大</button>
+            <button type="button" class="btn btn-outline btn-sm" id="map-zoom-out" aria-label="地図を縮小">− 縮小</button>
+            <button type="button" class="btn btn-outline btn-sm" id="map-zoom-reset">全体表示</button>
+          </div>
+        </div>
+
+        <div class="map-layout">
+          <div class="atlas-map-card">
+            <div id="world-map-mount"></div>
+            <div class="atlas-map-legend">
+              <div class="legend-items">
+                <span><span class="legend-dot" style="background:#15263c;"></span>首都ピン</span>
+                <span><span class="legend-dot" style="background:#b58326;"></span>間違いやすい首都（最大都市と異なる）</span>
+                <span><span class="legend-dot" style="background:#1d7a52;"></span>クイズ習得済み</span>
+                <span><span class="legend-dot" style="background:#c94235;"></span>選択中</span>
+              </div>
+              <span>ドラッグで移動 · スクロールで拡大縮小</span>
+            </div>
+          </div>
+
+          <aside class="map-inspector-card" id="map-inspector" aria-live="polite"></aside>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           VIEW 4: 国旗・首都図鑑 (Encyclopedia)
+           ================================================================ -->
+      <section class="view-panel" id="view-atlas" role="tabpanel" aria-labelledby="tab-atlas" hidden>
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">全197カ国 国旗・首都図鑑</h2>
+            <p class="section-desc">国名・首都名・色・モチーフ（十字・星・太陽・三日月・動物など）から検索して、国旗の歴史と首都の位置を詳しく学べます。</p>
+          </div>
+        </div>
+
+        <div class="atlas-filter-panel">
+          <div class="atlas-search-row">
+            <div class="search-input-wrap">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+              <input
+                type="search"
+                class="search-input"
+                id="atlas-search-input"
+                placeholder="国名・首都名・英語名・キーワードで検索（例：太陽、ワシ、キャンベラ、北欧）"
+                autocomplete="off"
+              />
+            </div>
+
+            <select class="select-control" id="atlas-sort-select" aria-label="並び替え">
+              <option value="default">地域・定番順</option>
+              <option value="name">国名 五十音順</option>
+              <option value="capital">首都名 五十音順</option>
+              <option value="distance">東京から近い順</option>
+              <option value="difficulty">難易度順</option>
+            </select>
+
+            <button type="button" class="btn btn-outline btn-sm" id="atlas-filter-reset">条件リセット</button>
+          </div>
+
+          <div class="filter-rows">
+            <div class="filter-line">
+              <span class="filter-line-label">地域</span>
+              <div class="chip-group" id="atlas-region-chips">
+                <button type="button" class="chip is-active" data-atlas-region="all">すべて</button>
+                <button type="button" class="chip" data-atlas-region="asia">アジア (49)</button>
+                <button type="button" class="chip" data-atlas-region="europe">欧州 (45)</button>
+                <button type="button" class="chip" data-atlas-region="africa">アフリカ (54)</button>
+                <button type="button" class="chip" data-atlas-region="north-america">北中米 (23)</button>
+                <button type="button" class="chip" data-atlas-region="south-america">南米 (12)</button>
+                <button type="button" class="chip" data-atlas-region="oceania">オセアニア (14)</button>
+              </div>
+            </div>
+
+            <div class="filter-line">
+              <span class="filter-line-label">色</span>
+              <div class="chip-group" id="atlas-color-chips">
+                <button type="button" class="chip is-active" data-atlas-color="all">すべて</button>
+                <button type="button" class="chip" data-atlas-color="赤">赤</button>
+                <button type="button" class="chip" data-atlas-color="白">白</button>
+                <button type="button" class="chip" data-atlas-color="青">青</button>
+                <button type="button" class="chip" data-atlas-color="水色">水色</button>
+                <button type="button" class="chip" data-atlas-color="緑">緑</button>
+                <button type="button" class="chip" data-atlas-color="黄">黄</button>
+                <button type="button" class="chip" data-atlas-color="黒">黒</button>
+                <button type="button" class="chip" data-atlas-color="オレンジ">オレンジ</button>
+              </div>
+            </div>
+
+            <div class="filter-line">
+              <span class="filter-line-label">モチーフ</span>
+              <div class="chip-group" id="atlas-motif-chips">
+                <button type="button" class="chip is-active" data-atlas-motif="all">すべて</button>
+                <button type="button" class="chip" data-atlas-motif="三色旗">三色旗</button>
+                <button type="button" class="chip" data-atlas-motif="十字">十字</button>
+                <button type="button" class="chip" data-atlas-motif="星">星</button>
+                <button type="button" class="chip" data-atlas-motif="太陽・天体">太陽・天体</button>
+                <button type="button" class="chip" data-atlas-motif="三日月">三日月</button>
+                <button type="button" class="chip" data-atlas-motif="紋章・動物">紋章・動物</button>
+                <button type="button" class="chip" data-atlas-motif="植物">植物</button>
+                <button type="button" class="chip" data-atlas-motif="ユニオンジャック">ユニオンジャック</button>
+              </div>
+            </div>
+
+            <div class="filter-line">
+              <span class="filter-line-label">特集</span>
+              <div class="chip-group" id="atlas-special-chips">
+                <button type="button" class="chip is-active" data-atlas-special="all">すべて</button>
+                <button type="button" class="chip chip-gold" data-atlas-special="tricky">★ 間違いやすい首都 (33)</button>
+                <button type="button" class="chip" data-atlas-special="bookmarked">復習リスト</button>
+                <button type="button" class="chip" data-atlas-special="unmastered">未習得のみ</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="atlas-count-bar">
+          <span id="atlas-result-count">全 197 カ国・地域を表示中</span>
+          <span>カードをクリックすると国旗の歴史と首都の拡大地図が開きます</span>
+        </div>
+
+        <div class="atlas-grid" id="atlas-grid"></div>
+      </section>
+
+      <!-- ================================================================
+           VIEW 5: 国旗の歴史・系統ガイド (Flag History)
+           ================================================================ -->
+      <section class="view-panel" id="view-history" role="tabpanel" aria-labelledby="tab-history" hidden>
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">国旗の歴史とデザイン系統ガイド</h2>
+            <p class="section-desc">なぜ北欧は十字なのか？なぜアフリカは緑・黄・赤が多いのか？歴史の背景を知ると、世界の国旗と首都が一気に覚えやすくなります。</p>
+          </div>
+        </div>
+
+        <div class="history-subtabs" id="history-subtabs" role="tablist" aria-label="歴史ガイド切替">
+          <button type="button" class="chip is-active" data-history-tab="timeline" id="hist-tab-timeline">国旗の歴史年表（1219〜2024）</button>
+          <button type="button" class="chip" data-history-tab="families" id="hist-tab-families">6大デザイン系統（ファミリー）</button>
+          <button type="button" class="chip" data-history-tab="lookalikes" id="hist-tab-lookalikes">そっくり国旗・見分け方 10選</button>
+          <button type="button" class="chip chip-gold" data-history-tab="tricky" id="hist-tab-tricky">最大都市と違う！間違いやすい首都 33選</button>
+        </div>
+
+        <div id="history-content"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ==================================================================
+       HisatorNotebook 広告バナー（hisator-notebook.com）
+       ================================================================== -->
+  <section class="promo-section ad-slot" id="hisator-promo-section" aria-labelledby="promo-hisator-heading">
+    <div class="container">
+      <aside class="promo-hisator-banner" id="inline-hisator-banner" aria-label="PR：HisatorNotebook のご案内">
+        <img
+          class="promo-hisator-logo"
+          src="./assets/hisator-logo.webp"
+          width="62"
+          height="62"
+          alt="HisatorNotebook ロゴ"
+          loading="lazy"
+          decoding="async"
+        />
+        <div>
+          <span class="promo-eyebrow">
+            <span class="promo-ad-pill">広告 · PR</span>
+            <span>hisator-notebook.com · Windows / Android · 30言語対応</span>
+          </span>
+          <h2 class="promo-hisator-title" id="promo-hisator-heading">
+            世界の地理・国旗・歴史の学びを、HisatorNotebook でマインドマップ整理
+          </h2>
+          <p class="promo-hisator-desc">
+            <strong>HisatorNotebook</strong> は、階層マインドマップ・ノート・PDF直接書き込み・動画メモ・3大AI連携（ChatGPT / Gemini / Claude）と317種の資格試験対策をひとつに統合したオールインワン・ワークスペース。学習ノートの体系化に最適です。
+          </p>
+        </div>
+        <div class="promo-hisator-actions">
+          <a
+            class="promo-btn-gold"
+            id="inline-hisator-link"
+            href="https://hisator-notebook.com/"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+          >
+            HisatorNotebook 公式サイト ↗
+          </a>
+          <button type="button" class="promo-btn-outline-light" id="inline-adfree-btn" data-open-adfree>
+            利用者 ID で広告を非表示
+          </button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Footer & Live Visitor Counter -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong>世界の国旗・首都アトラス — World Flags &amp; Capitals</strong>
+        <p>
+          全197カ国・地域の公式比率SVG国旗（Wikimedia Commons / Public Domain）と Natural Earth 110m 地図データ（Public Domain）を使用し、国旗の歴史・色の意味・首都の正確な位置を体系的に学べる無料学習サイトです。学習記録はお使いのブラウザ内のみに保存されます。
+        </p>
+      </div>
+
+      <div class="visitor-odometer-card" id="footer-visitor-card" aria-label="来客数カウンター">
+        <div class="odometer-header">
+          <span class="odometer-title">来客数カウンター</span>
+          <span class="odometer-badge" data-visitor-status data-state="live">LIVE</span>
+        </div>
+        <div class="odometer-metrics">
+          <div>
+            <span class="odometer-metric-label">累計来客数</span>
+            <span class="odometer-metric-val" id="footer-visitor-total" data-visitor-total>—</span>
+          </div>
+          <div>
+            <span class="odometer-metric-label">本日の来客数</span>
+            <span class="odometer-metric-val" id="footer-visitor-today" data-visitor-today>—</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer" id="footer-hisator-link">
+          PR：HisatorNotebook 公式サイト ↗
+        </a>
+        <button type="button" class="footer-link-btn" id="footer-adfree-btn" data-open-adfree>
+          広告非表示設定（利用者 ID）
+        </button>
+        <a href="https://pg-darksan.github.io/" target="_blank" rel="noopener noreferrer">
+          Darksan Webアプリ一覧 ↗
+        </a>
+        <a href="https://github.com/PG-Darksan/world-flags-quiz" target="_blank" rel="noopener noreferrer">
+          GitHub リポジトリ ↗
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal 1: Country Detail Sheet -->
+  <div class="modal-overlay" id="modal-country" role="dialog" aria-modal="true" aria-labelledby="modal-country-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modal-country-title" tabindex="-1">国の詳細</h2>
+        <button type="button" class="modal-close-btn" data-modal-close aria-label="閉じる">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-country-body"></div>
+    </div>
+  </div>
+
+  <!-- Modal 2: HisatorNotebook Sponsor Detail -->
+  <div class="modal-overlay" id="modal-ad" role="dialog" aria-modal="true" aria-labelledby="modal-ad-title" hidden>
+    <div class="modal-panel is-compact">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modal-ad-title" tabindex="-1">PR：HisatorNotebook のご紹介</h2>
+        <button type="button" class="modal-close-btn" data-modal-close aria-label="閉じる">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:14px;">
+          <img src="./assets/hisator-logo.webp" width="58" height="58" alt="HisatorNotebook" style="border-radius:14px;" />
+          <div>
+            <span class="tricky-badge">SPONSORED · Windows / Android</span>
+            <h3 style="margin:4px 0 0;font-family:var(--font-serif);font-size:19px;">HisatorNotebook</h3>
+          </div>
+        </div>
+        <p style="margin:0 0 12px;color:var(--ink-secondary);font-size:14px;">
+          <strong>マインドマップ・フリーノート・PDF直接編集・動画学習・3大AI連携（ChatGPT / Gemini / Claude）</strong>を1つに統合したオールインワン・ワークスペース。317資格試験対策や4画面分割機能で、地理・歴史・語学の知識整理を加速します。
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;">
+          <a
+            href="https://hisator-notebook.com/"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+            class="btn btn-primary"
+            id="modal-ad-visit-link"
+          >
+            hisator-notebook.com を開く ↗
+          </a>
+          <button type="button" class="btn btn-outline" id="modal-ad-open-adfree">
+            利用者 ID で広告を非表示
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: HisatorNotebook UID Ad-Free Setting -->
+  <div class="modal-overlay" id="modal-adfree" role="dialog" aria-modal="true" aria-labelledby="modal-adfree-title" hidden>
+    <div class="modal-panel is-compact">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modal-adfree-title" tabindex="-1">広告非表示設定（HisatorNotebook）</h2>
+        <button type="button" class="modal-close-btn" data-modal-close aria-label="閉じる">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-adfree-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Data & App Scripts -->
+  <script src="./js/world-map-data.js"></script>
+  <script src="./js/data-asia.js"></script>
+  <script src="./js/data-europe.js"></script>
+  <script src="./js/data-africa.js"></script>
+  <script src="./js/data-namerica.js"></script>
+  <script src="./js/data-samerica.js"></script>
+  <script src="./js/data-oceania.js"></script>
+  <script src="./js/data-history.js"></script>
+  <script src="./js/map-renderer.js"></script>
+  <script src="./js/visitor-counter.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
