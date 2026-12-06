@@ -1088,7 +1088,7 @@
   }
 
   function closeAllModals() {
-    ["modal-country", "modal-ad", "modal-adfree"].forEach((id) => {
+    ["modal-country", "modal-adfree"].forEach((id) => {
       const el = document.getElementById(id);
       if (el) el.hidden = true;
     });
@@ -1224,17 +1224,12 @@
       }
 
       // Open Ad-Free modal
-      if (target.closest("[data-open-adfree]") || target.id === "modal-ad-open-adfree") {
+      if (target.closest("[data-open-adfree]")) {
         closeAllModals();
         renderAdFreeModal();
         openModal("modal-adfree");
         return;
       }
-    });
-
-    // Header PR button -> Sponsor modal
-    document.getElementById("header-ad-btn")?.addEventListener("click", () => {
-      openModal("modal-ad");
     });
 
     // Flag Quiz Sidebar Controls
@@ -1414,7 +1409,7 @@
       }
       const tag = (e.target && e.target.tagName) || "";
       if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
-      if (!document.getElementById("modal-country").hidden || !document.getElementById("modal-ad").hidden || !document.getElementById("modal-adfree").hidden) {
+      if (!document.getElementById("modal-country").hidden || !document.getElementById("modal-adfree").hidden) {
         return;
       }
 
