@@ -127,10 +127,10 @@
           lapsed: true
         }));
         setStatus(createStatus(uid, false, "free", "lapsed"));
-        return { ok: false, adFree: false, message: "この利用者 ID では広告非表示の対象を確認できませんでした。" };
+        return { ok: false, adFree: false, message: "この利用者 ID は広告非表示の対象外" };
       }
     } catch (_) {
-      return { ok: false, message: "認証サーバーに接続できませんでした。しばらくしてからお試しください。" };
+      return { ok: false, message: "認証サーバーに接続できない。時間をおいて再試行" };
     }
   }
 

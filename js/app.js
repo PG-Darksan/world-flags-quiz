@@ -568,12 +568,12 @@
     const rank = rate >= 90 ? "S" : rate >= 75 ? "A" : rate >= 50 ? "B" : "C";
     const message =
       rate === 100
-        ? "全問正解！お見事な世界地理マスターです。"
+        ? "全問正解。世界地理マスター"
         : rate >= 80
-          ? "素晴らしい正答率です！さらなる難易度にも挑戦してみましょう。"
+          ? "高い正答率。さらに難しい設定にも挑戦できる"
           : rate >= 50
-            ? "ナイスチャレンジ！間違えた国を復習すると一気に記憶が定着します。"
-            : "まずは図鑑や世界地図で眺めながら、少しずつ攻略していきましょう！";
+            ? "間違えた国を復習すると記憶が定着する"
+            : "まずは図鑑や世界地図で確認しながら少しずつ攻略";
 
     const mistakesHtml = qState.mistakes.length
       ? `
@@ -748,7 +748,7 @@
     }
 
     if (!list.length) {
-      grid.innerHTML = `<p style="grid-column:1/-1;text-align:center;padding:36px 0;color:var(--ink-muted);">該当する国・地域が見つかりませんでした。検索条件をゆるめてお試しください。</p>`;
+      grid.innerHTML = `<p style="grid-column:1/-1;text-align:center;padding:36px 0;color:var(--ink-muted);">該当する国・地域がない。検索条件をゆるめる</p>`;
       return;
     }
 
@@ -868,7 +868,7 @@
       container.innerHTML = `
         <div style="margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
           <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
-            シドニーではなくキャンベラ、ニューヨークではなくワシントンD.C.、イスタンブールではなくアンカラなど、クイズで間違いやすい ${trickyList.length} カ国の首都を一覧で確認できます。
+            シドニーではなくキャンベラ、ニューヨークではなくワシントンD.C.、イスタンブールではなくアンカラなど、間違いやすい ${trickyList.length} カ国の首都の一覧
           </p>
           <button type="button" class="btn btn-primary btn-sm" id="launch-tricky-quiz-btn">この33カ国で首都クイズに挑戦 →</button>
         </div>
@@ -1015,7 +1015,7 @@
 
     body.innerHTML = `
       <p style="margin:0 0 12px;font-size:14px;color:var(--ink-secondary);">
-        <strong>HisatorNotebook</strong> にログインしている方は、アプリ内の利用者 ID (UID) を登録することで、サイト上の広告バナー・ヘッダー広告ボタンを非表示にできます（pg-darksan.github.io 配下の他アプリとも設定を共有します）。
+        <strong>HisatorNotebook</strong> にログイン済みなら、アプリ内の利用者 ID (UID) を登録すると広告を非表示にできる（pg-darksan.github.io 配下の他アプリと設定を共有）
       </p>
       <div style="padding:12px 14px;border-radius:var(--radius-sm);background:var(--bg-paper);border:1px solid var(--border-hair);margin-bottom:14px;font-size:13.5px;">
         現在の状態：
