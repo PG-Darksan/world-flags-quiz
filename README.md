@@ -2,7 +2,7 @@
 
 世界全197カ国・地域の公式比率SVG国旗と Natural Earth 世界地図を使って、**国旗クイズ・首都クイズ・国旗の歴史・首都の位置**を楽しく体系的に学べる無料Webサイト（ビルド不要・純粋 HTML / CSS / JavaScript）です。
 
-- **公開 URL（GitHub Pages）**: https://pg-darksan.github.io/world-flags-quiz/
+- **公開 URL（GitHub Pages）**: https://world-flags-quiz.hisator-notebook.com/
 
 ## 主な機能
 
